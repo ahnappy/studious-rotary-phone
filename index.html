@@ -362,7 +362,7 @@
 
     <p style="font-size:13px;color:var(--muted);margin-top:12px;">所有套餐均包含 512G 闪迪金卡。</p>
 
-    <div class="deposit">押金 <b>¥3000</b> <span style="font-size:12px;color:var(--muted);font-weight:400">（租金超 300 元部分可抵扣，满 3000 免押金，详见租前须知）</span></div>
+    <div class="deposit">押金 <b>¥3000</b> <span style="font-size:12px;color:var(--muted);font-weight:400">（租金超 100 元部分可抵扣，满 3000 免押金，详见租前须知）</span></div>
   </section>
 
   <!-- 租赁流程 -->
@@ -440,7 +440,7 @@
             { name: '大套餐', price: 35, note: '', tag: '推荐' }
           ],
           notes: [
-            '<span class="notice-red">押金及抵扣：押金 3000 元。单次租赁租金总额超过 300 元的部分可自动抵扣押金（例：租金 500 元时押金 2800 元，租金 1000 元时押金 2300 元）；单次租金达到 3000 元后免押金。归还验机无损坏后全额退还。</span>',
+            '<span class="notice-red">押金及抵扣：押金 3000 元。单次租赁租金总额超过 100 元的部分可自动抵扣押金（例：租金 500 元时押金 2600 元，租金 1000 元时押金 2100 元）；单次租金达到 3000 元后免押金。归还验机无损坏后全额退还。</span>',
             '<span class="notice-red">赔偿标准：机身轻微磨损赔偿 5-10 元；摄像头 / 屏幕若磨损、划痕、碎裂，依程度赔偿 100-300 元。</span>',
             '<span class="notice-red">档期费：租金交付后一方临时反悔，需补偿 40% 档期费（如租金 30 元：出租人反悔共返还 42 元，承租人反悔仅返还 18 元，其他套餐按同比例计算）。</span>',
             '租赁 / 归还时双方当面或视频验机，确保不事后追责；归还前需预留 5% 以上电量。',
@@ -471,7 +471,7 @@
             { name: '大套餐', price: 30, note: '', tag: '推荐' }
           ],
           notes: [
-            '<span class="notice-red">押金及抵扣：押金 3000 元。单次租赁租金总额超过 300 元的部分可自动抵扣押金（例：租金 500 元时押金 2800 元，租金 1000 元时押金 2300 元）；单次租金达到 3000 元后免押金。归还验机无损坏后全额退还。</span>',
+            '<span class="notice-red">押金及抵扣：押金 3000 元。单次租赁租金总额超过 100 元的部分可自动抵扣押金（例：租金 500 元时押金 2600 元，租金 1000 元时押金 2100 元）；单次租金达到 3000 元后免押金。归还验机无损坏后全额退还。</span>',
             '<span class="notice-red">赔偿标准：机身轻微磨损赔偿 5-10 元；摄像头 / 屏幕若磨损、划痕、碎裂，依程度赔偿 100-300 元。</span>',
             '<span class="notice-red">档期费：租金交付后一方临时反悔，需补偿 40% 档期费（如租金 25 元：出租人反悔共返还 35 元，承租人反悔仅返还 15 元，其他套餐按同比例计算）。</span>',
             '租赁 / 归还时双方当面或视频验机，确保不事后追责；归还前需预留 5% 以上电量。',
@@ -684,7 +684,7 @@
         var total = days * price;
         var depositText = '¥3000';
         if (total >= 3000) { depositText = '免押金'; }
-        else if (total > 300) { depositText = '¥' + (3000 - (total - 300)); }
+        else if (total > 100) { depositText = '¥' + (3000 - (total - 100)); }
         var longTip = document.getElementById('sLongTip');
         if (isLong) { longTip.style.display = ''; } else { longTip.style.display = 'none'; }
         document.getElementById('sPlan').textContent = planName + '（' + price + ' 元/天）';
